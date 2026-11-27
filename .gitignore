@@ -1,0 +1,17 @@
+.venv/
+.python/
+__pycache__/
+*.pyc
+
+# Arquivos gerados pelo Unity
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/Build/
+/Builds/
+*.csproj
+*.sln
+/dcc-mcp-blender
+/Unity-MCP

@@ -1,0 +1,1 @@
+﻿O jogo não pode ser pesado, tem que rodar tranquilamente em um computador i7-7700 com 16gb ram

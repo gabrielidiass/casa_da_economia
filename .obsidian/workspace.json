@@ -1,0 +1,219 @@
+{
+  "main": {
+    "id": "593619bb9f8e71b5",
+    "type": "split",
+    "children": [
+      {
+        "id": "85fe7208d7b6cffd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d4e452da15152d60",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/enunciado_do_trabalho.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "enunciado_do_trabalho"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e538e577f5ce4b21",
+    "type": "split",
+    "children": [
+      {
+        "id": "ae0f5df37d0aa42e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "29575bc17b8f5a36",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "c4b60a92727f39fa",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "98db54915cb858c7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "d18ae9bd0b004abd",
+    "type": "split",
+    "children": [
+      {
+        "id": "58698a5e1cb10f33",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a93d13299a0dfb76",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "docs/enunciado_do_trabalho.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos"
+            }
+          },
+          {
+            "id": "b53a64421dd7dead",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "docs/enunciado_do_trabalho.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída"
+            }
+          },
+          {
+            "id": "96a23a9290fb0ef0",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "aede219d8089758b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "db6b81fe88f5c4a8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "docs/enunciado_do_trabalho.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "d4e452da15152d60",
+  "lastOpenFiles": [
+    "docs/ideias_arquitetura.md",
+    "docs/ideias_jogo.md",
+    "docs/jogo.md",
+    "Temp/ADB-Refresh422c091f1ebe6c5a8a13d17dc698303c",
+    "Library/Bee/TundraBuildState.state",
+    "Library/Bee/artifacts/2400b0aE.dag/Assembly-CSharp.dll.mvfrm",
+    "Library/Bee/artifacts/2400b0aE.dag/Assembly-CSharp.UnityAdditionalFile.txt",
+    "Library/Bee/artifacts/2400b0aE.dag/Assembly-CSharp.rsp",
+    "Library/Bee/artifacts/2400b0aE.dag/Assembly-CSharp.dll.mvfrm.rsp",
+    "Library/Bee/artifacts/2400b0aE.dag/Assembly-CSharp.rsp2",
+    "Library/Bee/buildprogram0.traceevents",
+    "Library/Bee/backend1.traceevents",
+    "Library/Bee/TundraBuildState.state.map",
+    "docs/tema_do_trabalho.md",
+    "Assets/Models/Professor/wood_door_01.png",
+    "Assets/Models/Professor/tijoloN.png",
+    "Assets/Models/Professor/tijolo.png",
+    "Assets/Models/Professor/terra.jpg",
+    "Assets/Models/Professor/tambor3.png",
+    "Assets/Models/Professor/tambor2.png",
+    "Assets/Models/Professor/tambor1.png",
+    "Assets/Models/Professor/Street_Lamp_SM.png",
+    "Assets/Models/Professor/Street_Lamp_DM.png",
+    "Assets/Models/Professor/porta.jpg",
+    "docs/enunciado_do_trabalho.md"
+  ]
+}
