@@ -13,5 +13,7 @@ __pycache__/
 /Builds/
 *.csproj
 *.sln
-/dcc-mcp-blender
-/Unity-MCP
+*.slnx
+/.vscode/
+/.obsidian/
+/estrutura.txt

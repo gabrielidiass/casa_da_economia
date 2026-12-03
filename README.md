@@ -1,46 +1,19 @@
 # Casa da Economia
 
-Estrutura inicial para um projeto de computação gráfica com Blender e Unity.
+Jogo educacional em primeira pessoa sobre o consumo consciente de água e energia.
 
-```text
-AGENTS.md
-README.md
-PROGRESS.md
-docs/
-  Requisitos.pdf
-  Tema.txt
-Blender/
-  gerar_casa.py
-  gerar_objetos.py
-Assets/
-  Models/
-  Textures/
-  Scenes/
-  Prefabs/
-  Scripts/
-    Editor/
-      SceneBuilder.cs
-ProjectSettings/
-Packages/
-```
+## Abrir no Unity
 
-## Estado inicial
+No Unity Hub, adicione a pasta do projeto e abra com o Editor **6000.0.50f1**. Abra a cena `Assets/Scenes/CasaDaEconomia.unity` e pressione Play.
 
-Os geradores e o SceneBuilder são esqueletos, ainda sem geração de conteúdo.
-`docs/Requisitos.pdf` é um aviso provisório: substitua pelo documento original.
-Complete `docs/Tema.txt` com o tema e o escopo aprovados.
+## Executar no Windows
 
-Python 3.13 e bpy 5.3.0 estão disponíveis em `.venv`:
+Em Windows 64 bits, extraia todo o ZIP do build e abra `CasaDaEconomia.exe`. Mantenha as DLLs e a pasta `CasaDaEconomia_Data` ao lado do executável. Para jogar pelo build, não é necessário instalar o Unity.
 
-```bash
-source .venv/bin/activate
-python Blender/gerar_casa.py
-python Blender/gerar_objetos.py
-```
+## Modelagem
 
-A raiz foi preparada para Unity 6000.0.50f1, versão instalada localmente.
-As demais configurações serão geradas pelo Unity ao abrir a pasta como projeto.
-A importação e execução no Editor ainda não foram validadas.
+Os arquivos editáveis da casa e dos objetos estão em `Blender/CasaEconomia.blend` e `Blender/ObjetosEconomia.blend`. Os modelos importados pelo Unity estão em `Assets/Models/`.
 
-Os repositórios auxiliares `Unity-MCP/` e `dcc-mcp-blender/` foram preservados.
-O projeto separado `Unity-MCP/` declara Unity 6000.6.2f1.
+## Créditos
+
+Rigged Fps Arms por J-Toastie, via [Poly Pizza](https://poly.pizza/m/XdHWM8uSAO), sob licença [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). O modelo dos braços foi adaptado para uso na cena.

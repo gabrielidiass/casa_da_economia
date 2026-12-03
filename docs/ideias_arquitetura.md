@@ -1,2 +1,0 @@
-﻿- código modularizado
-- sem comentários, apenas docstrings no início do arquivo explicando em uma frase o que aquele arquivo faz
